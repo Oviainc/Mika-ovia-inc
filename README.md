@@ -1,3 +1,7 @@
+> **Ovia Inc fork** — We maintain this fork of [wangzan101/Mika](https://github.com/wangzan101/Mika), an on-device AI agent for Android that operates apps and the web to get things done. **Story:** our agent work runs local wherever possible — the receptionist stack answers from a machine on the premises, not a distant cloud. An agent that lives on the phone itself, working the apps already installed, extends that same direction, and pairs with the Android automation work already in the collection. Upstream credit: wangzan101. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+
+---
+
 <div align="center">
 
 <img src="docs/media/logo.png" alt="Mika" width="88" />
