@@ -1,4 +1,32 @@
-> **Ovia Inc fork** — We maintain this fork of [wangzan101/Mika](https://github.com/wangzan101/Mika), an on-device AI agent for Android that operates apps and the web to get things done. **Story:** our agent work runs local wherever possible — the receptionist stack answers from a machine on the premises, not a distant cloud. An agent that lives on the phone itself, working the apps already installed, extends that same direction, and pairs with the Android automation work already in the collection. Upstream credit: wangzan101. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+![Ovia Inc — Mika in action from the repo assets: one sentence sends a message on the background screen while the phone stays in hand](docs/media/wechat-send-side.gif)
+
+# Mika, on the OVIA shelf
+
+> **Ovia Inc fork.** This repository is a fork of [wangzan101/Mika](https://github.com/wangzan101/Mika), kept by Ovia Inc Studio Lab. Upstream credit: wangzan101 and the upstream contributors. Licence: Apache-2.0 (see LICENSE in this repository).
+
+## What this is, and why we hold it
+
+Mika is an on-device AI agent for Android that operates apps and the web to get things done: a person says what is needed in one sentence, and the agent works the installed apps on a hidden background screen until the task is done, while the phone stays usable in hand. The repository carries the Android application, its skills and MCP connections, and the release builds.
+
+On our shelves Mika is the on-device mobile seat of the agent group, beside the Android automation fork held here too. Our agent work runs local wherever possible, and an agent that lives on the phone itself, working the apps already installed, extends that same direction to the device a person already carries.
+
+## Story
+
+The upstream project opened on October 29, 2026, as a working phone agent rather than a chat surface: the demos in the upstream documentation show messages sent, carts filled, groups summarised and flights compared, each from one sentence, each stopping before a payment step. We forked the project on November 4, 2026, six days after it opened, at the November 4, 2026 snapshot. What we evaluate: task completion on real apps against the demo claims, the background screen model and its permission shape, skills and MCP fit, on-device privacy in practice, and failure recovery when an app changes under the agent. The fit runs across our work in AI agents, where the phone is a working surface; context engineering, where a long task has to hold its goal across many screens; BI and data work, where phone gathered material feeds records; and virtual production, where mobile capture and coordination are part of the pipeline. Upstream ships its own README editions in Chinese, Japanese, Korean and Spanish, linked in the upstream documentation below.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines: des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. Mika occupe, sur nos étagères, le siège mobile et local du groupe des agents: un agent sur l'appareil Android qui utilise les applications et le web pour accomplir une tâche dite en une phrase, sur un écran de fond, pendant que le téléphone reste en main. Nous évaluons l'accomplissement des tâches sur de vraies applications, le modèle de permissions et la confidentialité sur l'appareil. Licence: Apache-2.0; tout le crédit revient à wangzan101 et aux contributeurs amont.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: sistemas que responden, aprenden, crean, sumergen, aseguran y duran, todo gestionado de principio a fin. Mika ocupa, en nuestros estantes, el asiento móvil y local del grupo de agentes: un agente en el dispositivo Android que usa las aplicaciones y la web para completar una tarea dicha en una frase, en una pantalla de fondo, mientras el teléfono sigue en la mano. Evaluamos la finalización de tareas en aplicaciones reales, el modelo de permisos y la privacidad en el dispositivo. Licencia: Apache-2.0; todo el crédito es de wangzan101 y de los colaboradores originales.
+
+## OVIA modifications and sync
+
+Our modifications are limited to this README header and repository metadata unless stated otherwise. The code is unchanged from the fork point. Sync status at this pass, December 5, 2026: diverged, ahead 1 documentation commit, behind 1,460 upstream commits, merge base 43f9dfe (November 4, 2026). No sync was applied in this pass; at this distance a sync is a reviewed snapshot adoption, and that is the recommendation.
+
+Related in the collection: artemis-ovia-inc carries the Android automation seat beside this on-device agent, and the agent harness group holds the desktop and server agent forks.
 
 ---
 
